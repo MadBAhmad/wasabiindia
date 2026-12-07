@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance Marketing | Wasabi</title>
+<meta name="description" content="Performance marketing from Wasabi: paid search, paid social, programmatic, app growth and ICP-matched lead generation, measured on customers.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.icp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,80px);align-items:center}
+.icp h2{font-size:clamp(44px,5.6vw,96px)}
+.icp .lead{font:400 17px/1.55 var(--sans);color:var(--mute);margin:24px 0 32px;max-width:38ch}
+.icp .act{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.scr{background:#fff;border:1px solid var(--line);padding:clamp(18px,2vw,30px);font:400 15px/1.4 var(--sans);box-shadow:0 40px 80px -50px rgba(0,0,0,.35)}
+.scr .h{display:flex;justify-content:space-between;gap:12px;font:500 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding-bottom:14px;border-bottom:1px solid var(--ink)}
+.scr .r{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);animation:icpPop .7s both}
+.scr .r:last-child{border-bottom:0}
+.scr .r small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
+.scr .r b{font:600 11px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.scr .r.no{color:#a7a39b}.scr .r.no>span{text-decoration:line-through;text-decoration-color:#cfccc6}
+.scr .r.ok b{color:var(--red)}
+.scr .r:nth-child(3){animation-delay:.25s}.scr .r:nth-child(4){animation-delay:.5s}.scr .r:nth-child(5){animation-delay:.75s}.scr .r:nth-child(6){animation-delay:1s}
+@keyframes icpPop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.n4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.n4 div{padding:24px 16px 0 0}
+.n4 b{display:block;font:500 clamp(72px,9vw,160px)/.9 var(--serif);letter-spacing:-.03em}
+.n4 span{display:block;font:500 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-top:14px;max-width:20ch}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,22px)}
+.vs article{padding:clamp(22px,2.4vw,36px);background:var(--panel)}
+.vs article.k{background:var(--dark);color:#f3f1ec}
+.vs h3{font-size:clamp(30px,3vw,48px)}
+.vs ul{list-style:none;margin:22px 0 0;padding:0;font:400 15px var(--sans)}
+.vs li{padding:13px 0;border-top:1px solid var(--line)}
+.vs article.k li{border-color:#2a2a2a}
+.vs article:not(.k) li{color:var(--mute)}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.how div{padding:22px 18px 0 0}
+.how span{font:500 12px var(--sans);letter-spacing:.08em;color:var(--mute)}
+.how b{display:block;font:500 clamp(28px,2.8vw,44px)/1.02 var(--serif);margin-top:10px;letter-spacing:-.02em}
+.how p{font:400 14px/1.5 var(--sans);color:var(--mute);margin-top:12px;max-width:26ch}
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,22px)}
+.offer article{border-top:1px solid var(--ink);padding-top:22px}
+.offer article.k{background:var(--dark);color:#f3f1ec;border-top:0;padding:24px clamp(20px,2.2vw,32px) 30px}
+.offer .lab{display:block;margin-bottom:12px}
+.offer article.k .lab{color:#9a968f}
+.offer h3{font-size:clamp(34px,3.6vw,60px)}
+.offer p.s{font:400 15px var(--sans);color:var(--mute);margin-top:10px}
+.offer article.k p.s{color:#bdb9b1}
+.offer ul{list-style:none;margin:20px 0 0;padding:0;font:400 15px var(--sans)}
+.offer li{padding:12px 0;border-top:1px solid var(--line)}
+.offer article.k li{border-color:#2a2a2a}
+.pnote{font:400 15px/1.55 var(--sans);color:var(--mute);margin-top:26px;max-width:62ch}
+.pnote a{color:var(--ink)}
+.inds{display:flex;flex-wrap:wrap;gap:10px 34px;font:500 clamp(24px,2.6vw,42px)/1.2 var(--serif);letter-spacing:-.01em}
+.inds span:nth-child(even){color:#a7a39b}
+.fun{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,22px)}
+.fun .zoom{aspect-ratio:4/5}
+.fun .lab{display:block;margin-top:16px}
+.fun h3{font-size:clamp(28px,2.6vw,42px);margin-top:6px}
+.fun p{font:400 14px/1.5 var(--sans);color:var(--mute);margin-top:8px;max-width:30ch}
+.fun small{display:block;font:600 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-top:14px}
+.fq2{border-top:1px solid var(--ink);max-width:980px}
+.fq2 details{border-bottom:1px solid var(--line)}
+.fq2 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;padding:22px 0;font:500 clamp(20px,1.8vw,28px)/1.2 var(--serif)}
+.fq2 summary::-webkit-details-marker{display:none}
+.fq2 summary::after{content:"+";font:300 26px/1 var(--sans);color:var(--mute);transition:transform .3s}
+.fq2 details[open] summary::after{transform:rotate(45deg)}
+.fq2 details p{color:var(--mute);padding:0 0 24px;max-width:64ch;font:400 15px/1.55 var(--sans)}
+.hd2{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
+.hd2 h2{font-size:clamp(40px,5.4vw,92px)}
+.hd2 p{font:400 16px/1.55 var(--sans);color:var(--mute);max-width:40ch}
+@media(max-width:900px){.icp,.vs,.offer{grid-template-columns:1fr}.n4,.how{grid-template-columns:1fr 1fr}.n4 div,.how div{padding-bottom:24px}.fun{grid-template-columns:1fr}.fun .zoom{aspect-ratio:16/11}}
+@media (prefers-reduced-motion:reduce){.scr .r{animation:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://wasabiindia.com/#org", "name": "Wasabi", "url": "https://wasabiindia.com", "email": "digital@wasabiindia.com", "slogan": "Nobody remembers plain.", "description": "Creative studio and AI marketing company in Bangalore, India and Milan, Italy.", "address": {"@type": "PostalAddress", "streetAddress": "Level 15, Concorde Towers, 1 Vittal Mallya Road, Ashok Nagar, UB City", "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "postalCode": "560001", "addressCountry": "IN"}}, {"@type": "Service", "name": "Performance Marketing", "provider": {"@id": "https://wasabiindia.com/#org"}, "areaServed": ["IN", "IT"], "description": "Paid media built on measurement, with ICP-matched lead generation."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What counts as a matched lead?", "acceptedAnswer": {"@type": "Answer", "text": "A lead that meets every criterion in your ICP checklist and has a validated email and phone number."}}, {"@type": "Question", "name": "What if a lead doesn't match?", "acceptedAnswer": {"@type": "Answer", "text": "Leads that miss the agreed ICP are replaced one for one under our replacement policy."}}, {"@type": "Question", "name": "Can you add our own screening questions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Qualifying questions are a separate add-on. Share yours, or we will design them around your ICP."}}, {"@type": "Question", "name": "How is data handled?", "acceptedAnswer": {"@type": "Answer", "text": "Leads are captured with consent and shared only with you, in line with India's data protection rules."}}, {"@type": "Question", "name": "How fast can we start?", "acceptedAnswer": {"@type": "Answer", "text": "Once we have your ICP and offer, we brief, build and launch quickly. Ask us for a timeline."}}]}]}</script>
+</head>
+<body>
+<header class="top" id="nav"><div class="in">
+<a class="mark" href="index.html" aria-label="Wasabi home"></a>
+<nav class="nav" aria-label="Main"><a href="about.html">About</a><a href="work.html">Work</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="contact.html">Contact</a><a class="btn" href="contact.html">Bring us a brief</a><button class="burger" aria-expanded="false" aria-controls="mnav">Menu</button></nav>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="Mobile"><a href="about.html">About</a><a href="work.html">Work</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="contact.html">Contact</a></nav>
+<section class="fh sm" id="top"><video src="media/v-performance.mp4" poster="media/v-performance-poster.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+<div class="in"><p class="crumb"><a href="services.html">Services</a> &nbsp;/&nbsp; Performance Marketing</p><h1 class="rv">Every rupee, accounted for<span class="d">.</span></h1><div class="row rv"><p>Performance Marketing. Paid media built on measurement, judged on customers, not clicks.</p><a class="btn w" href="contact.html">Bring us a brief <span aria-hidden="true">→</span></a></div></div></section>
+<section class="sp"><div class="in pts">
+<div><p class="lab" style="margin-bottom:18px">Performance Marketing</p><h2 class="rv ptt">Measurement first. Everything else follows<span class="d">.</span></h2><div class="ptl rv"><details class="pt" open data-i="0"><summary><span>Measure first. Spend second<span class="d">.</span></span></summary><p>Tracking and attribution you can trust, live before a single rupee is spent.</p></details><details class="pt" data-i="1"><summary><span>Be there when they look<span class="d">.</span></span></summary><p>Paid search and shopping that capture demand the moment it appears.</p></details><details class="pt" data-i="2"><summary><span>Find them before they look<span class="d">.</span></span></summary><p>Paid social, programmatic and video that create demand in the right audience.</p></details><details class="pt" data-i="3"><summary><span>Installs that stay<span class="d">.</span></span></summary><p>App campaigns and app store optimisation (ASO) built for retention, not vanity.</p></details><details class="pt" data-i="4"><summary><span>Leads your sales team wants to call<span class="d">.</span></span></summary><p>Every enquiry screened against your ideal customer profile (ICP). Misses replaced, one for one.</p></details></div></div>
+<figure class="ptf rv"><img class="ph on" src="media/m-ceiling.webp" alt="" loading="lazy" data-i="0"><img class="ph" src="media/m-train.webp" alt="" loading="lazy" data-i="1"><img class="ph" src="media/city.webp" alt="" loading="lazy" data-i="2"><img class="ph" src="media/m-glass.webp" alt="" loading="lazy" data-i="3"><img class="ph" src="media/meeting.webp" alt="" loading="lazy" data-i="4"></figure>
+</div></section>
+<section class="blk mdl"><div class="in"><div class="bh"><p class="lab rv">How we work</p></div><h2 class="rv">The growth loop<span class="d">.</span></h2><p class="msub rv">Every campaign runs the same disciplined cycle, every two weeks.</p><ol class="flow" style="--n:5"><li class="rv"><span class="fn">01</span><h3>Measure</h3><p>Server-side tracking and customer relationship management (CRM) data connected before a rupee is spent.</p></li><li class="rv"><span class="fn">02</span><h3>Model</h3><p>Ideal customer profile, audience segments and the economics of each.</p></li><li class="rv"><span class="fn">03</span><h3>Launch</h3><p>Structured test cells across search, social and video, each with one clear question.</p></li><li class="rv"><span class="fn">04</span><h3>Learn</h3><p>Incrementality and lead quality, not just clicks, decide what worked.</p></li><li class="rv"><span class="fn">05</span><h3>Scale</h3><p>Budget moves to what is proven. What is not gets cut fast.</p></li></ol><p class="loop rv"><span class="lp" aria-hidden="true"></span>Each cycle starts with what the last one taught us.</p></div></section>
+<section class="blk mdl"><div class="in"><div class="bh"><p class="lab rv">The model</p></div><h2 class="rv">The measurement stack<span class="d">.</span></h2><p class="msub rv">Four layers, read from the top. If the bottom is broken, nothing above it can be trusted.</p><div class="stk"><div class="sr rv"><div class="sb" style="--w:100%"><span>Business outcome</span></div><p>Revenue, pipeline and customer acquisition cost (CAC) payback.</p></div><div class="sr rv"><div class="sb" style="--w:100%"><span>Marketing efficiency</span></div><p>Marketing efficiency ratio (MER) and return on ad spend (ROAS) by channel.</p></div><div class="sr rv"><div class="sb" style="--w:100%"><span>Channel signals</span></div><p>Cost per click, click-through rate and conversion rate.</p></div><div class="sr rv"><div class="sb" style="--w:100%"><span>Data foundation</span></div><p>Server-side tracking, offline conversions and clean CRM sync.</p></div></div></div></section>
+<section class="fb"><img class="ph" src="media/apartments.webp" alt="" loading="lazy"><div class="in"><h2 class="rv">We don't report clicks. We report customers<span class="d">.</span></h2></div></section>
+<section class="sp" id="icp"><div class="in icp">
+<div class="rv"><p class="lab">ICP-matched leads</p><h2 style="margin-top:14px">Leads your sales team wants to call<span class="d">.</span></h2><p class="lead">Every enquiry is checked against your ideal customer profile (ICP) before it reaches you. Your team talks to buyers, not junk.</p><div class="act"><a class="btn" href="contact.html">Get a sample batch <span aria-hidden="true">→</span></a><a class="lnk" href="#how">How it works</a></div></div>
+<div class="scr rv" aria-label="Example of enquiries screened against an ideal customer profile">
+<div class="h"><span>Incoming enquiries</span><span>Checked against your ICP</span></div>
+<div class="r ok"><span>Head of Marketing, SaaS, 120 staff<small>Bangalore · valid phone and email</small></span><b>Matched</b></div>
+<div class="r no"><span>Student, no company<small>Outside target role</small></span><b>Removed</b></div>
+<div class="r ok"><span>Founder, fintech, 45 staff<small>Mumbai · valid phone and email</small></span><b>Matched</b></div>
+<div class="r no"><span>Invalid number<small>Phone failed validation</small></span><b>Removed</b></div>
+<div class="r ok"><span>Sales Director, D2C, 200 staff<small>Delhi NCR · valid phone and email</small></span><b>Matched</b></div>
+</div>
+</div></section>
+<section class="sp t0"><div class="in"><div class="n4">
+<div class="rv"><b>4</b><span>ICP checks on every lead</span></div>
+<div class="rv"><b>1:1</b><span>Replacement for any lead that misses</span></div>
+<div class="rv"><b>3</b><span>Funnel stages, one plan</span></div>
+<div class="rv"><b>11+</b><span>Years in performance marketing</span></div>
+</div></div></section>
+<section class="sp"><div class="in">
+<div class="hd2"><h2 class="rv">A form fill is not a lead<span class="d">.</span></h2><p class="rv">A regular lead is anyone who filled in a form. A matched lead is someone we have screened against the customer you actually want.</p></div>
+<div class="vs">
+<article class="rv"><p class="lab">Regular enquiry</p><h3 style="margin-top:10px">Anyone<span class="d">.</span></h3><ul><li>Any role, any company</li><li>Contact details unchecked</li><li>Your sales team filters it by hand</li></ul></article>
+<article class="k rv"><p class="lab" style="color:#9a968f">ICP-matched enquiry</p><h3 style="margin-top:10px">The one<span class="d">.</span></h3><ul><li>Role and seniority confirmed</li><li>Industry and company size match</li><li>Location in your target market</li><li>Working email and phone</li></ul></article>
+</div></div></section>
+<section class="sp t0" id="how"><div class="in"><p class="lab" style="margin-bottom:18px">How it works</p><div class="how">
+<div class="rv"><span>01</span><b>Share your ICP<span class="d">.</span></b><p>Role, industry, company size and target locations, written into a screening checklist.</p></div>
+<div class="rv"><span>02</span><b>We run the campaigns<span class="d">.</span></b><p>Enquiries come in through pages built around your offer.</p></div>
+<div class="rv"><span>03</span><b>We screen every enquiry<span class="d">.</span></b><p>Each lead is checked against your ICP, and contact details are validated.</p></div>
+<div class="rv"><span>04</span><b>You get matches only<span class="d">.</span></b><p>Delivered to your CRM, sheet or WhatsApp. Misses replaced, one for one.</p></div>
+</div></div></section>
+<section class="sp"><div class="in">
+<div class="hd"><h2 class="rv">What do bad leads cost you<span class="d">?</span></h2></div>
+<div class="calc">
+<div class="rv">
+<label for="r1">Leads a month <output id="o1">200</output><input type="range" id="r1" min="50" max="2000" step="50" value="200"></label>
+<label for="r2">Share that don't fit <output id="o2">50%</output><input type="range" id="r2" min="10" max="90" step="5" value="50"></label>
+<label for="r3">Minutes wasted on each <output id="o3">15 min</output><input type="range" id="r3" min="5" max="45" step="5" value="15"></label>
+</div>
+<div class="res rv"><div><div class="big" id="hrs">25</div><p>hours a month spent on people who were never going to buy.</p></div><p id="days">About 3 working days of your sales team's time, every month.</p><a class="btn w" href="contact.html" style="align-self:flex-start">Get matched leads <span aria-hidden="true">→</span></a></div>
+</div></div></section>
+<section class="sp t0"><div class="in">
+<div class="hd2"><h2 class="rv">Choose your filter<span class="d">.</span></h2><p class="rv">Start with the base offer. Add qualifying questions when your sales team wants deeper filtering.</p></div>
+<div class="offer">
+<article class="rv"><span class="lab">The base offer</span><h3>ICP-Matched<span class="d">.</span></h3><ul><li>Role and seniority</li><li>Industry and company size</li><li>Location</li><li>Working email and phone</li></ul></article>
+<article class="k rv"><span class="lab">Add-on</span><h3>Qualifying Questions<span class="d">.</span></h3><p class="s">Everything in ICP-Matched, plus:</p><ul><li>Custom questions built around your ICP</li><li>Need, timeline and current solution</li><li>Your questions, or ours</li></ul></article>
+</div>
+<p class="pnote rv">Priced per lead, as a monthly retainer, or a mix of both. Qualifying questions are priced as an add-on. <a href="contact.html">Ask for a quote</a>.</p>
+</div></section>
+<section class="sp" style="background:var(--panel)"><div class="in">
+<p class="lab" style="margin-bottom:22px">Built for teams that sell to a defined buyer</p>
+<div class="inds rv"><span>B2B services</span><span>SaaS</span><span>Fintech</span><span>D2C and retail</span><span>Luxury</span><span>Real estate</span><span>Education</span></div>
+</div></section>
+<section class="sp"><div class="in">
+<div class="hd2"><h2 class="rv">Full funnel. One plan. One report<span class="d">.</span></h2><p class="rv">Each stage warms up the next, so the people who enquire already know and trust you.</p></div>
+<div class="fun">
+<article class="rv"><div class="zoom"><img class="ph" src="media/city.webp" alt="" loading="lazy"></div><span class="lab">Top of funnel</span><h3>Awareness<span class="d">.</span></h3><p>Reach the right audience before they are ready to buy.</p><small>Measured on reach and attention</small></article>
+<article class="rv"><div class="zoom"><img class="ph" src="media/m-climb.webp" alt="" loading="lazy"></div><span class="lab">Middle of funnel</span><h3>Consideration<span class="d">.</span></h3><p>Content and retargeting that give interested people reasons to choose you.</p><small>Measured on engagement and return visits</small></article>
+<article class="rv"><div class="zoom"><img class="ph" src="media/m-ceiling.webp" alt="" loading="lazy"></div><span class="lab">Bottom of funnel</span><h3>Conversion<span class="d">.</span></h3><p>Landing pages and ICP-matched lead generation that turn interest into enquiries.</p><small>Measured on cost per matched lead</small></article>
+</div></div></section>
+<section class="sp t0"><div class="in"><p class="lab" style="margin-bottom:18px">Questions</p><div class="fq2 rv">
+<details><summary>What counts as a matched lead?</summary><p>A lead that meets every criterion in your ICP checklist and has a validated email and phone number.</p></details>
+<details><summary>What if a lead doesn't match?</summary><p>Leads that miss the agreed ICP are replaced one for one under our replacement policy.</p></details>
+<details><summary>Can you add our own screening questions?</summary><p>Yes. Qualifying questions are a separate add-on. Share yours, or we will design them around your ICP.</p></details>
+<details><summary>How is data handled?</summary><p>Leads are captured with consent and shared only with you, in line with India's data protection rules.</p></details>
+<details><summary>How fast can we start?</summary><p>Once we have your ICP and offer, we brief, build and launch quickly. Ask us for a timeline.</p></details>
+</div></div></section>
+<section class="sp"><div class="in"><div class="hd"><h2 class="rv" style="font-size:clamp(36px,4vw,64px)">Works well with<span class="d">.</span></h2></div><div class="svc c4"><a class="rv" href="service-brand.html"><div class="zoom"><img class="ph" src="media/m-figure.webp" alt="" loading="lazy"></div><h3>Brand &amp; Communication</h3><p>Look like no one else.</p></a><a class="rv" href="service-ai-visibility.html"><div class="zoom"><img class="ph" src="media/m-oculus.webp" alt="" loading="lazy"><span class="new">New</span></div><h3>AI Visibility &amp; Search</h3><p>When they ask, be the answer.</p></a><a class="rv" href="service-agentic-ai.html"><div class="zoom"><img class="ph" src="media/m-escalator.webp" alt="" loading="lazy"></div><h3>Agentic AI Marketing</h3><p>AI that does the work, not the demo.</p></a><a class="rv" href="service-web-app.html"><div class="zoom"><img class="ph" src="media/m-bridge-fog.webp" alt="" loading="lazy"></div><h3>Web &amp; App Development</h3><p>Beautiful. And it sells.</p></a></div></div></section>
+<section class="end"><div class="in"><h2 class="rv">Got a brief? Bring it messy<span class="d">.</span></h2><div class="r rv"><a class="btn w" href="contact.html">Bring us a brief <span aria-hidden="true">→</span></a></div></div></section>
+<footer><div class="in">
+<div class="fg">
+<div><a class="mark lg" href="index.html" aria-label="Wasabi home"></a><p>Creative Studio · AI Marketing<br>Bangalore, India &amp; Milan, Italy</p></div>
+<div><b>Services</b><ul><li><a href="service-brand.html">Brand &amp; Communication</a></li><li><a href="service-performance.html">Performance Marketing</a></li><li><a href="service-ai-visibility.html">AI Visibility &amp; Search</a></li><li><a href="service-agentic-ai.html">Agentic AI Marketing</a></li><li><a href="service-web-app.html">Web &amp; App Development</a></li></ul></div>
+<div><b>Wasabi</b><ul><li><a href="about.html">About</a></li><li><a href="work.html">Work</a></li><li><a href="team.html">Team</a></li><li><a href="team.html#join">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><b>Say hello</b><p>digital@wasabiindia.com<br>Level 15, Concorde Towers<br>UB City, Bengaluru</p></div>
+</div>
+<p class="credit">Some of the work on this site was created by members of our team during their time at WPP, Ruder Finn and ZenSciences. Credit for that work belongs to those agencies and their clients.</p>
+<div class="legal"><span>© 2026 Wasabi Creative Studio · AI Marketing</span><a href="#nav">Back to top ↑</a></div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
